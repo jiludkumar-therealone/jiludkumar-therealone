@@ -25,20 +25,13 @@ Suggested pins:
 2. Any public utility repos (Linux Buddy, etc.)
 3. Leave remaining slots for future public work
 
-## Stats widgets
+## Badges
 
-The old `github-readme-stats.vercel.app` URLs often show broken images (rate limits).
+The README uses **static shield badges only** — no dynamic stat cards.
 
-This README uses:
+GitHub's image proxy blocks many third-party stats URLs (`Cannot proxy the given URL`) and dynamic shields that call `api.github.com` directly.
 
-- **Shield badges** — always work (followers, public repo count)
-- **demolab mirrors** — `github-readme-stats.demolab.com` and `streak-stats.demolab.com`
-
-If dynamic cards still break in your browser:
-
-1. **Settings → Profile → Contributions** → enable **Include private contributions**
-2. Wait 24h for GitHub API cache to refresh
-3. Or remove the two `<img>` stat cards — shield badges remain
+Optional: enable **Include private contributions** under Settings → Profile so your contribution graph reflects private repo work (graph only — not shown as badges).
 
 ## Push profile README
 

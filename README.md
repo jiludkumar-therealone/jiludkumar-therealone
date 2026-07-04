@@ -117,17 +117,15 @@ HR roster import, L1/L2 evaluator workflows, photo CDN, printable reports. Super
 <div align="center">
 
 [![GitHub followers](https://img.shields.io/github/followers/jiludkumar-therealone?label=Followers&style=for-the-badge&color=0d9488)](https://github.com/jiludkumar-therealone?tab=followers)
-[![Public repos](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fjiludkumar-therealone&query=%24.public_repos&label=Public%20repos&style=for-the-badge&color=0f766e)](https://github.com/jiludkumar-therealone?tab=repositories)
 [![Profile views](https://komarev.com/ghpvc/?username=jiludkumar-therealone&label=Profile%20views&color=0d9488&style=for-the-badge)](https://github.com/jiludkumar-therealone)
+[![Portfolio](https://img.shields.io/badge/Portfolio-live-0f766e?style=for-the-badge)](https://portfolio.hypernova-prime.in)
+[![Cloudflare](https://img.shields.io/badge/Stack-Cloudflare%20edge-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://portfolio.hypernova-prime.in)
 
 <br/>
 
-<img height="170" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=jiludkumar-therealone&theme=default&hide_border=true&border_radius=10&background=f8fafc&stroke=cbd5e1&ring=0d9488&fire=0d9488&currStreakNum=0f172a&sideNums=475569&currStreakLabel=0d9488&sideLabels=475569&dates=94a3b8" />
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.demolab.com/api?username=jiludkumar-therealone&show_icons=true&theme=default&hide_border=true&border_radius=10&background=f8fafc&title_color=0f172a&text_color=475569&icon_color=0d9488" />
+[View contribution graph →](https://github.com/jiludkumar-therealone)
 
 </div>
-
-<sub>Dynamic cards use <a href="https://github.com/anuraghazra/github-readme-stats">demolab mirrors</a>. If images break, use the shield badges above — they always load. Enable <strong>Include private contributions</strong> in Settings → Profile for accurate streaks.</sub>
 
 ---
 
