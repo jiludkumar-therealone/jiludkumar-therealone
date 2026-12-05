@@ -1,8 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="172" viewBox="0 0 1200 172" role="img" aria-label="Jilu Dileep Kumar — AI and Digital Solutions Engineer">
-  <rect width="1200" height="172" fill="#0B1220" rx="8"/>
-  <rect x="0.5" y="0.5" width="1199" height="171" fill="none" stroke="#1E293B" rx="8"/>
-  <rect x="48" y="42" width="3" height="88" fill="#60A5FA"/>
-  <text x="68" y="68" fill="#F1F5F9" font-family="Plus Jakarta Sans, Segoe UI, system-ui, sans-serif" font-size="32" font-weight="700">Jilu Dileep Kumar</text>
-  <text x="68" y="100" fill="#60A5FA" font-family="Plus Jakarta Sans, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="600">AI &amp; Digital Solutions Engineer | API Integration | eCommerce &amp; Enterprise Systems</text>
-  <text x="68" y="128" fill="#94A3B8" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13">Manama, Capital Governorate, Bahrain · 7 years experience · jiludkumar.dev</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Jilu Dileep Kumar — APIs by day, Blu-Stars fleet by night">
+  <rect width="1200" height="190" fill="#0B1220" rx="8"/>
+  <rect x="0.5" y="0.5" width="1199" height="189" fill="none" stroke="#1E293B" rx="8"/>
+
+  <!-- Subtle Blu-Stars constellation & starfield -->
+  <g opacity="0.75">
+    <line x1="930" y1="62" x2="1015" y2="44" stroke="#1E293B" stroke-width="1.2"/>
+    <line x1="1015" y1="44" x2="1095" y2="92" stroke="#1E293B" stroke-width="1.2"/>
+    <line x1="1015" y1="44" x2="1048" y2="132" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="930" cy="62" r="2.5" fill="#60A5FA"/>
+    <circle cx="1015" cy="44" r="3.5" fill="#60A5FA"/>
+    <circle cx="1095" cy="92" r="2.5" fill="#60A5FA"/>
+    <circle cx="1048" cy="132" r="2" fill="#94A3B8"/>
+    <circle cx="885" cy="118" r="1.5" fill="#94A3B8" opacity="0.55"/>
+    <circle cx="972" cy="144" r="1.5" fill="#60A5FA" opacity="0.6"/>
+    <circle cx="1132" cy="54" r="1.5" fill="#94A3B8" opacity="0.55"/>
+    <circle cx="1142" cy="138" r="2" fill="#60A5FA" opacity="0.45"/>
+    <circle cx="842" cy="48" r="1.5" fill="#94A3B8" opacity="0.4"/>
+  </g>
+
+  <!-- Terminal-inspired editorial header -->
+  <text x="52" y="54" fill="#60A5FA" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13">$ whoami --fleet=blu-stars</text>
+  <text x="52" y="96" fill="#F1F5F9" font-family="Plus Jakarta Sans, Segoe UI, system-ui, sans-serif" font-size="34" font-weight="700">Jilu Dileep Kumar</text>
+  <text x="52" y="130" fill="#94A3B8" font-family="Plus Jakarta Sans, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="500">Enterprise APIs &amp; retail POS by day · Blu-Stars bot fleet by night</text>
+  <text x="52" y="156" fill="#60A5FA" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5">Manama, Bahrain · jiludkumar.dev</text>
 </svg>
