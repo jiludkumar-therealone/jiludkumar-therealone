@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" alt="Jilu Dileep Kumar — Enterprise APIs, POS, and a fleet of AI bots" width="100%" />
 
-**[jiludkumar.dev](https://jiludkumar.dev)** · [LinkedIn](https://linkedin.com/in/jilu-d-kumar) · [Email](mailto:jiludkumar@gmail.com)
+**[jiludkumar.dev](https://jiludkumar.dev)** · [LinkedIn](https://linkedin.com/in/jilu-d-kumar) · [Email](mailto:hello@jiludkumar.dev)
 
 I spend my days wiring APIs together and my nights captaining a fleet of AI bots. Building things that talk to other things across India and Bahrain—the serious resume lives at **[jiludkumar.dev](https://jiludkumar.dev)**.
 
