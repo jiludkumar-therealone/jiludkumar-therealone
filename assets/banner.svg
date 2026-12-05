@@ -1,26 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Jilu Dileep Kumar — APIs by day, Blu-Stars fleet by night">
-  <rect width="1200" height="190" fill="#0B1220" rx="8"/>
-  <rect x="0.5" y="0.5" width="1199" height="189" fill="none" stroke="#1E293B" rx="8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-label="Jilu Dileep Kumar — Enterprise APIs and Blu-Stars fleet">
+  <rect width="1200" height="176" fill="#0B1220" rx="8"/>
+  <rect x="0.5" y="0.5" width="1199" height="175" fill="none" stroke="#1E293B" rx="8"/>
 
   <!-- Subtle Blu-Stars constellation & starfield -->
-  <g opacity="0.75">
-    <line x1="930" y1="62" x2="1015" y2="44" stroke="#1E293B" stroke-width="1.2"/>
-    <line x1="1015" y1="44" x2="1095" y2="92" stroke="#1E293B" stroke-width="1.2"/>
-    <line x1="1015" y1="44" x2="1048" y2="132" stroke="#1E293B" stroke-width="1.2"/>
-    <circle cx="930" cy="62" r="2.5" fill="#60A5FA"/>
-    <circle cx="1015" cy="44" r="3.5" fill="#60A5FA"/>
-    <circle cx="1095" cy="92" r="2.5" fill="#60A5FA"/>
-    <circle cx="1048" cy="132" r="2" fill="#94A3B8"/>
-    <circle cx="885" cy="118" r="1.5" fill="#94A3B8" opacity="0.55"/>
-    <circle cx="972" cy="144" r="1.5" fill="#60A5FA" opacity="0.6"/>
-    <circle cx="1132" cy="54" r="1.5" fill="#94A3B8" opacity="0.55"/>
-    <circle cx="1142" cy="138" r="2" fill="#60A5FA" opacity="0.45"/>
-    <circle cx="842" cy="48" r="1.5" fill="#94A3B8" opacity="0.4"/>
+  <g opacity="0.8">
+    <line x1="950" y1="58" x2="1030" y2="42" stroke="#1E293B" stroke-width="1.2"/>
+    <line x1="1030" y1="42" x2="1105" y2="86" stroke="#1E293B" stroke-width="1.2"/>
+    <line x1="1030" y1="42" x2="1060" y2="124" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="950" cy="58" r="2.5" fill="#60A5FA"/>
+    <circle cx="1030" cy="42" r="3.5" fill="#60A5FA"/>
+    <circle cx="1105" cy="86" r="2.5" fill="#60A5FA"/>
+    <circle cx="1060" cy="124" r="2" fill="#94A3B8"/>
+    <circle cx="905" cy="112" r="1.5" fill="#94A3B8" opacity="0.55"/>
+    <circle cx="990" cy="136" r="1.5" fill="#60A5FA" opacity="0.6"/>
+    <circle cx="1140" cy="50" r="1.5" fill="#94A3B8" opacity="0.55"/>
+    <circle cx="1148" cy="130" r="2" fill="#60A5FA" opacity="0.45"/>
   </g>
 
-  <!-- Terminal-inspired editorial header -->
-  <text x="52" y="54" fill="#60A5FA" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13">$ whoami --fleet=blu-stars</text>
-  <text x="52" y="96" fill="#F1F5F9" font-family="Plus Jakarta Sans, Segoe UI, system-ui, sans-serif" font-size="34" font-weight="700">Jilu Dileep Kumar</text>
-  <text x="52" y="130" fill="#94A3B8" font-family="Plus Jakarta Sans, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="500">Enterprise APIs &amp; retail POS by day · Blu-Stars bot fleet by night</text>
-  <text x="52" y="156" fill="#60A5FA" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5">Manama, Bahrain · jiludkumar.dev</text>
+  <text x="52" y="50" fill="#60A5FA" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" letter-spacing="1.2">BLU-STARS // MANAMA, BAHRAIN</text>
+  <text x="52" y="92" fill="#F1F5F9" font-family="Plus Jakarta Sans, Segoe UI, system-ui, sans-serif" font-size="36" font-weight="700">Jilu Dileep Kumar</text>
+  <text x="52" y="128" fill="#94A3B8" font-family="Plus Jakarta Sans, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="500">Enterprise APIs &amp; POS · Blu-Stars bot fleet</text>
 </svg>
