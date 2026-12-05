@@ -1,141 +1,29 @@
-<div align="center">
+<img src="assets/banner.svg" alt="Jilu Dileep Kumar — AI &amp; Digital Solutions Engineer" width="100%" />
 
-<img src="assets/banner.svg" alt="Jilu Dileep Kumar" width="100%" />
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1200&color=0D9488&center=true&vCenter=true&width=640&lines=IT+Manager+Assistant+Dev;Day+to+Day+Discount+Center+%C2%B7+Bahrain;Building+the+codename+fleet;Platform+engineering+%7C+Cloudflare+edge)](https://git.io/typing-svg)
-
-**IT Manager Assistant Dev** @ **Day to Day Discount Center** · Bahrain
-
-[Portfolio](https://portfolio.hypernova-prime.in) · [LinkedIn](https://linkedin.com/in/jilu-d-kumar) · [Email](mailto:jiludkumar@gmail.com)
-
-</div>
+[Portfolio (`jiludkumar.dev`)](https://jiludkumar.dev) · [LinkedIn](https://linkedin.com/in/jilu-d-kumar) · [Email](mailto:jiludkumar@gmail.com)
 
 ---
 
-## About
+AI Developer &amp; Integration-Focused IT Systems Engineer with 7 years of experience in enterprise system integration, REST API development, and AI-powered automation. Skilled in secure API integrations, IT infrastructure management, and intelligent workflow automation.
 
-**IT Manager Assistant Dev** at **Day to Day Discount Center, Bahrain** — designing and shipping production retail systems on Cloudflare edge infrastructure.
+### Experience Highlights
 
-Five years in Bangalore as a ServiceNow developer at **Infosys** and **PwC** (ITSM, Hardware Asset Management, HR Service Delivery — 11 integrations, virtual-agent automation). Now building end-to-end platform systems: storefronts, branch signage, HR tooling, camera intelligence, and airgapped live events.
+- **Day to Day Discount Center (Bahrain, Feb 2026 – Present):** Support POS card payment terminals integration with ERP, receipt printers, and 29+ Windows POS registers; designed a server-side POS/ERP receipt validation REST API; built and operate the Cloudflare-hosted online storefront (`daytodaybh.com`) and media back-office; built a Python/FastAPI REST middleware connecting a vehicle-recognition camera system to enterprise software for a manufacturing client.
+- **PwC US (Bangalore, Dec 2022 – Aug 2025):** Built and supported 50+ production ServiceNow integrations across HR payroll, billing, finance, and core HR systems (OAuth 2.0, Basic Auth, IAM, MID Server file imports, e-bonding), deployed Virtual Agent and Document Intelligence workflows (~35% reduction in manual HR support effort), and integrated ServiceNow HAM with external provisioning and shipping vendor APIs.
+- **Infosys (Bangalore, Nov 2019 – Dec 2022):** Engineered scoped applications, ITSM/CSM modules, Service Portal widgets, Business Rules, ACLs, and Update Set migrations for an Australian enterprise client.
 
-Dedicated learner — constantly upskilling in AI-assisted development and production app deployments.
+### Side Work &amp; Upskilling
 
----
+- **AI-Powered Agents &amp; Workflow Automation (Past 11 months):** Developed AI-powered agents to accelerate software development, automate coding workflows, and improve IT operations.
+- **AIL Context Compressor (AILv1):** Free MIT-licensed context compression tool, live on Agensi (published 1 Nov 2026).
+- **Currently Upskilling:** Payment-gateway API integrations, hosted checkout flows, and webhook event handling—building on existing REST API, OAuth 2.0, and merchant POS experience.
 
-## Day to Day fleet
+### Core Stack &amp; Certifications
 
-Private source repos — showcased here and on **[portfolio.hypernova-prime.in](https://portfolio.hypernova-prime.in)**. No repo access needed; live surfaces linked where public.
-
-<details open>
-<summary><strong>ONYX</strong> · MOIC-compliant raffle engine <code>🔒 private</code></summary>
-
-<br/>
-
-Airgapped live-draw system for in-store raffles. Sealed CSV manifests, SHA-256 integrity, cryptographic draws, admin command center + audience display. Deliberately isolated from the cloud fleet.
-
-`Flask` · `Vue` · `SQLite` · `Airgap LAN` · **Live:** airgapped only
-
-</details>
-
-<details>
-<summary><strong>FORGE</strong> · Enterprise asset & CDN pipeline <code>🔒 private</code></summary>
-
-<br/>
-
-Central nervous system for retail media — ingest, barcode labeling, campaign deploy into R2/D1. Powers the live storefront catalog. Zero Trust admin.
-
-`Next.js` · `D1` · `R2` · `Zero Trust` · **Live:** [forge.daytodaybh.com](https://forge.daytodaybh.com)
-
-</details>
-
-<details>
-<summary><strong>AERO</strong> · Production storefront & PWA <code>🔒 private</code></summary>
-
-<br/>
-
-Public e-commerce for daytodaybh.com. Forge-driven catalog and campaign APIs, branch-aware promos, EN/AR i18n, BEACON signage fallback.
-
-`React 19` · `Vite` · `PWA` · **Live:** [daytodaybh.com](https://daytodaybh.com)
-
-</details>
-
-<details>
-<summary><strong>IRIS</strong> · Branch camera intelligence <code>🔒 private</code></summary>
-
-<br/>
-
-Dahua IPCam / NVR discovery across branch LANs. ARP + TCP 37777 deep hunt, clone detection, vis-network topology maps. Field laptops at branch outposts.
-
-`Python` · `Flask` · `Scapy` · **Live:** internal tooling
-
-</details>
-
-<details>
-<summary><strong>BEACON</strong> · Branch digital signage <code>🔒 private</code></summary>
-
-<br/>
-
-Fullscreen HTML5 player for Samsung Tizen and Android TV fleets. Upload portal → R2 → dynamic playlists. Embeddable in AERO when promos are offline.
-
-`Workers` · `R2` · `Tizen` · **Live:** [signage.daytodaybh.com](https://signage.daytodaybh.com)
-
-</details>
-
-<details>
-<summary><strong>MERIT</strong> · Employee performance appraisal <code>🔒 private</code></summary>
-
-<br/>
-
-HR roster import, L1/L2 evaluator workflows, photo CDN, printable reports. Supervisor → Manager → HR pipeline on Zero Trust subdomain.
-
-`Workers` · `D1` · `R2` · `Access` · **Live:** [hr.pa.daytodaybh.com](https://hr.pa.daytodaybh.com)
-
-</details>
-
-> **Can't pin private repos?** Pin **[my-portfolio](https://github.com/jiludkumar-therealone/my-portfolio)** instead — it links here and to every live surface above.
+- **APIs &amp; Auth:** REST APIs · OAuth 2.0 · Basic / Bearer / API Keys · Postman · ServiceNow Integration Hub
+- **Systems &amp; Cloud:** Python · React / Next.js · Docker · Cloudflare Workers, D1 &amp; R2 · Retail POS Operations
+- **Certifications:** ITIL v4 Foundation · ServiceNow CSA · ServiceNow CIS – Discovery · ServiceNow Micro-Certifications (Integration Hub, Flow Designer, Virtual Agent, Performance Analytics, Predictive Intelligence, ATF)
 
 ---
 
-## Homelab
-
-**[hypernova-prime.in](https://hypernova-prime.in)** — `Orion` · `Argus` · `Apollo` (Ubuntu on Oracle Always Free) · Docker · **Tailscale** live · **Headscale** learning
-
----
-
-## Tech stack
-
-**Platform** · Cloudflare Workers & Pages · D1 · R2 · Zero Trust  
-**Frontend** · React · Vite · TypeScript · Tailwind  
-**Backend** · Python · Flask · Node.js  
-**Ops** · Docker · Linux · Tailscale · Oracle Cloud  
-**Background** · ServiceNow ITSM/HRSD/HAM · Integration Hub · ITIL
-
----
-
-## GitHub
-
-<div align="center">
-
-[![GitHub followers](https://img.shields.io/github/followers/jiludkumar-therealone?label=Followers&style=for-the-badge&color=0d9488)](https://github.com/jiludkumar-therealone?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=jiludkumar-therealone&label=Profile%20views&color=0d9488&style=for-the-badge)](https://github.com/jiludkumar-therealone)
-[![Portfolio](https://img.shields.io/badge/Portfolio-live-0f766e?style=for-the-badge)](https://portfolio.hypernova-prime.in)
-[![Cloudflare](https://img.shields.io/badge/Stack-Cloudflare%20edge-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://portfolio.hypernova-prime.in)
-
-<br/>
-
-[View contribution graph →](https://github.com/jiludkumar-therealone)
-
-</div>
-
----
-
-## Connect
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.hypernova--prime.in-0d9488?style=for-the-badge)](https://portfolio.hypernova-prime.in)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-jilu--d--kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jilu-d-kumar)
-[![Email](https://img.shields.io/badge/Email-jiludkumar@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jiludkumar@gmail.com)
-[![Storefront](https://img.shields.io/badge/Live-daytodaybh.com-ef3842?style=for-the-badge)](https://daytodaybh.com)
-
----
-
-<sub>IT Manager Assistant Dev @ Day to Day Discount Center · B.Tech CSE, Saintgits (2015–2019) · Ex-PwC / Infosys</sub>
+Full resume and integration architecture diagrams at **[jiludkumar.dev](https://jiludkumar.dev)**.
