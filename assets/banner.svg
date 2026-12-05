@@ -1,23 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-label="Jilu Dileep Kumar — Enterprise APIs and Blu-Stars fleet">
-  <rect width="1200" height="176" fill="#0B1220" rx="8"/>
-  <rect x="0.5" y="0.5" width="1199" height="175" fill="none" stroke="#1E293B" rx="8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="192" viewBox="0 0 1200 192" role="img" aria-label="Jilu Dileep Kumar — Enterprise APIs, POS, and a fleet of AI bots">
+  <defs>
+    <clipPath id="ticker-clip">
+      <rect x="52" y="148" width="1096" height="24"/>
+    </clipPath>
+    <style>
+      .twinkle-a { animation: twinkle 3.2s ease-in-out infinite; }
+      .twinkle-b { animation: twinkle 4.4s ease-in-out 1.1s infinite; }
+      .twinkle-c { animation: twinkle 3.8s ease-in-out 2.0s infinite; }
+      .cursor { animation: blink 1.1s steps(1, end) infinite; }
+      .ticker-track { animation: scrollTicker 22s linear infinite; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes scrollTicker {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-680px); }
+      }
+    </style>
+  </defs>
 
-  <!-- Subtle Blu-Stars constellation & starfield -->
-  <g opacity="0.8">
-    <line x1="950" y1="58" x2="1030" y2="42" stroke="#1E293B" stroke-width="1.2"/>
-    <line x1="1030" y1="42" x2="1105" y2="86" stroke="#1E293B" stroke-width="1.2"/>
-    <line x1="1030" y1="42" x2="1060" y2="124" stroke="#1E293B" stroke-width="1.2"/>
-    <circle cx="950" cy="58" r="2.5" fill="#60A5FA"/>
-    <circle cx="1030" cy="42" r="3.5" fill="#60A5FA"/>
-    <circle cx="1105" cy="86" r="2.5" fill="#60A5FA"/>
-    <circle cx="1060" cy="124" r="2" fill="#94A3B8"/>
-    <circle cx="905" cy="112" r="1.5" fill="#94A3B8" opacity="0.55"/>
-    <circle cx="990" cy="136" r="1.5" fill="#60A5FA" opacity="0.6"/>
-    <circle cx="1140" cy="50" r="1.5" fill="#94A3B8" opacity="0.55"/>
-    <circle cx="1148" cy="130" r="2" fill="#60A5FA" opacity="0.45"/>
+  <rect width="1200" height="192" fill="#0B1220" rx="8"/>
+  <rect x="0.5" y="0.5" width="1199" height="191" fill="none" stroke="#1E293B" rx="8"/>
+
+  <!-- Subtle animated starfield & constellation -->
+  <g>
+    <line x1="950" y1="54" x2="1030" y2="38" stroke="#1E293B" stroke-width="1.2"/>
+    <line x1="1030" y1="38" x2="1105" y2="82" stroke="#1E293B" stroke-width="1.2"/>
+    <line x1="1030" y1="38" x2="1060" y2="118" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="950" cy="54" r="2.5" fill="#60A5FA" class="twinkle-b"/>
+    <circle cx="1030" cy="38" r="3.5" fill="#60A5FA" class="twinkle-a"/>
+    <circle cx="1105" cy="82" r="2.5" fill="#60A5FA" class="twinkle-c"/>
+    <circle cx="1060" cy="118" r="2" fill="#94A3B8" class="twinkle-a"/>
+    <circle cx="905" cy="106" r="1.5" fill="#94A3B8" class="twinkle-c"/>
+    <circle cx="990" cy="128" r="1.5" fill="#60A5FA" class="twinkle-b"/>
+    <circle cx="1140" cy="46" r="1.5" fill="#94A3B8" class="twinkle-a"/>
+    <circle cx="1148" cy="122" r="2" fill="#60A5FA" class="twinkle-c"/>
   </g>
 
-  <text x="52" y="50" fill="#60A5FA" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" letter-spacing="1.2">BLU-STARS // MANAMA, BAHRAIN</text>
-  <text x="52" y="92" fill="#F1F5F9" font-family="Plus Jakarta Sans, Segoe UI, system-ui, sans-serif" font-size="36" font-weight="700">Jilu Dileep Kumar</text>
-  <text x="52" y="128" fill="#94A3B8" font-family="Plus Jakarta Sans, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="500">Enterprise APIs &amp; POS · Blu-Stars bot fleet</text>
+  <text x="52" y="46" fill="#60A5FA" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" letter-spacing="1.2">MANAMA, BAHRAIN // JILUDKUMAR.DEV</text>
+  <text x="52" y="88" fill="#F1F5F9" font-family="Plus Jakarta Sans, Segoe UI, system-ui, sans-serif" font-size="36" font-weight="700">Jilu Dileep Kumar<tspan class="cursor" fill="#60A5FA">_</tspan></text>
+  <text x="52" y="122" fill="#94A3B8" font-family="Plus Jakarta Sans, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="500">Enterprise APIs &amp; POS · A fleet of AI bots</text>
+
+  <!-- Subtle ticker divider + scrolling marquee -->
+  <line x1="52" y1="142" x2="1148" y2="142" stroke="#1E293B" stroke-width="1"/>
+  <g clip-path="url(#ticker-clip)">
+    <g class="ticker-track">
+      <text x="52" y="166" fill="#60A5FA" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5">REST APIs · OAuth 2.0 · ServiceNow · Cloudflare · Docker · Python · Automated AI Tools, Workflows &amp; Skills ·   REST APIs · OAuth 2.0 · ServiceNow · Cloudflare · Docker · Python · Automated AI Tools, Workflows &amp; Skills ·</text>
+    </g>
+  </g>
 </svg>
